@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-10-23T09:48:33+08:00",
+  "updated_at": "2026-10-25T09:43:44+08:00",
   "videos": [
+    {
+      "title": "The Most Concerning AI Bubble Signals",
+      "channel": "The AI Daily Brief",
+      "date": "2026-10-23",
+      "url": "https://podcasts.apple.com/sr/podcast/the-most-concerning-ai-bubble-signals/id1680633614?i=1000797829869",
+      "summary": "Anthropic 临近 IPO，AI 泡沫担忧升温：NLW 逐项审视 GPU 滞销堆积在仓库、数据中心债务不稳、营收过度集中于风投背书初创等警示信号，并讨论什么情况下市场紧张会升级成更严重的问题。",
+      "source": "https://podcasts.apple.com/sr/podcast/the-most-concerning-ai-bubble-signals/id1680633614?i=1000797829869"
+    },
+    {
+      "title": "The New Apex Predator: CrowdStrike CEO George Kurtz on Adversaries Armed With AI Agents",
+      "channel": "No Priors",
+      "date": "2026-10-23",
+      "url": "https://m.youtube.com/watch?v=PST8yesYOSo",
+      "summary": "CrowdStrike CEO George Kurtz 与 Sarah Guo 对谈：攻击者已在用 AI 智能体作战，智能体正把高级攻击手法普及给低技能攻击者、压平攻击者金字塔；他分享 CrowdStrike 与 NVIDIA 共建前沿安全模型的思路、近期 Hugging Face 事件的教训，并认为 AI 和此前每次平台变革一样是机会的净创造者。",
+      "source": "https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688"
+    },
+    {
+      "title": "Democratizing Security for the Agentic Web with Cloudflare CTO Dane Knecht",
+      "channel": "No Priors",
+      "date": "2026-10-23",
+      "url": "https://m.youtube.com/watch?v=6VprwfSc4Xk",
+      "summary": "Cloudflare Connect 现场对谈：CTO Dane Knecht 谈向智能体网络过渡中安全沦为事后之想、零信任基础设施为何更抗打、修补 70 年软件遗产的挑战、Cloudflare 与 OpenAI 合作的 Signals 项目，以及为何对 AI 保持好奇是在 Cloudflare 成功的前提。",
+      "source": "https://podcasts.apple.com/us/podcast/no-priors-artificial-intelligence-technology-startups/id1668002688"
+    },
     {
       "title": "What will computer chips look like in 2045?",
       "channel": "Dwarkesh Patel",
