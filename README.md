@@ -1,3 +1,5 @@
+> 本静态监测页已停止更新。YouTube AI/科技视频每日自动追踪已迁移至 [podcast-daily-to-feishu](https://github.com/jiawen-w/podcast-daily-to-feishu) 与 [ai-hot-radar](https://github.com/jiawen-w/ai-hot-radar)，本仓库已归档保留。
+
 # YouTube 科技大V · 播客/AI 视频监测
 
 每天自动监测一批 YouTube 科技大V频道的播客对谈与 AI 相关视频，新增内容自动更新到此页面：
